@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>g06 Draft: Minutes of an Office Meeting · Articles · Caifeng</title>
+<title>g05 Draft: Polishing, the Light Path · Articles · Caifeng</title>
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,6 +15,9 @@
 html{scroll-behavior:smooth}
 body{background:var(--paper);color:var(--ink);font:16px/1.9 var(--sans);-webkit-font-smoothing:antialiased}
 body.night{--paper:#1C1B19;--ink:#E6E0D3;--ink2:#9C968A;--rule:#3A3731}
+/* logo 三道笔触跟随主题：夜间把固定墨色换成 --ink，否则深底上几乎看不见 */
+svg path[stroke="#1A1A1A"]{stroke:var(--ink)}
+svg path[stroke="#B23A2B"]{stroke:var(--zhu)}
 ::selection{background:var(--zhu);color:var(--paper)}
 a{color:inherit;text-decoration:none;border-bottom:1px solid var(--rule)}
 a:hover{border-color:var(--zhu)}
@@ -82,41 +85,34 @@ nav a.lang{border:0;font:12px var(--mono);letter-spacing:.18em;color:var(--ink2)
 <div id="bar"></div>
 <article>
 <div class="head"><div class="feng">Government official documents (GB/T 9704-2012)</div>
-<h1>g06 Draft: Minutes of an Office Meeting</h1>
-<div class="meta">about 459 words · 2 min read</div></div>
+<h1>g05 Draft: Polishing, the Light Path</h1>
+<div class="meta">about 368 words · 2 min read</div></div>
 <div class="body"><p><em>Translated from the Chinese; the techniques are annotated where English cannot carry them.</em></p>
 <p>[Note: this follows the Chinese official-document format GB/T 9704-2012; the Chinese text is the authoritative form.]</p>
-<p>[Note: the document blocks keep the Chinese date order — 2026年11月25日 is 25 November 2026.]</p>
+<p>[Note: the drafts are left in Chinese, because the trimming is a matter of Chinese wording; a literal English rendering follows each one.]</p>
 <blockquote>
-<p>The user's words: Turn the meeting notes into minutes of an office meeting.</p>
+<p>The user's words: Polish the passage below; not too wordy: ...</p>
 </blockquote>
-<h2>The engine's reply</h2>
-<p>Minutes are not a transcript: they do not set down who said what; they distill the spirit of the meeting and the matters decided, each with its lead unit, cooperating units and deadline. The user supplied no notes, so everything below is an invented demonstration [to be verified]; when the real notes arrive, it will be rewritten in the same structure.</p>
-<h2>First draft</h2>
-<p><strong>Minutes of the ××th Office Meeting of the Department Head of the ×× Provincial ×× Department, 2026</strong></p>
-<p>On 2026年11月24日 [to be verified], Department Head ××× chaired the ××th office meeting of the department head in the ×× meeting room of the department, to study matters including winter work safety and the execution of the annual budget. Department leaders ××× and ××× attended; the principal persons in charge of the relevant divisions of the department sat in. The minutes are as follows:</p>
-<p>一、On winter work-safety work</p>
-<p>The meeting held that since the beginning of winter the safety situation across the system has been generally stable, but hazards in some fields remain prominent. The meeting decided:</p>
-<p>（一）To carry out, across the whole system, a special action to investigate and rectify winter safety hazards. The Safety Supervision Division is to lead, with the operational divisions cooperating; the work plan is to be issued before 12月5日 [to be verified].</p>
-<p>（二）To produce a report on the situation once the special action is completed. The Safety Supervision Division is to lead; the report is to be submitted to the department's Party group before 2027年1月15日 [to be verified].</p>
-<p>二、On the execution of the 2026 budget</p>
-<p>The meeting noted that spending on some projects is currently slow and must be accelerated. The meeting decided:</p>
-<p>（一）To supervise one by one the projects whose execution rate is below ××% [to be verified]. The Finance Division is to lead, with the divisions responsible for the projects cooperating; a supervision list is to be produced before 12月10日.</p>
-<p>（二）Each division responsible for a project is to report its progress monthly. Each such division is responsible; reports go to the Finance Division before the 5th of each month.</p>
-<p>Present: ×××, ×××, ×××</p>
-<p>Attending without vote: ××× (Safety Supervision Division), ××× (Finance Division)</p>
-<p>Office of the ×× Provincial ×× Department</p>
-<p>2026年11月25日</p>
-<h2>Notes on delivery</h2>
+<h2>How the engine handles it</h2>
+<p>A polishing task takes the light path: read the draft through, check it against yourself, deliver — no follow-up questions, no research. The user's original text was an ellipsis, so a made-up but typical draft is used here for demonstration.</p>
+<p><strong>Original (invented example)</strong></p>
+<p>为了进一步切实有效地做好我们单位的安全生产各项工作，确保各项工作能够顺利地开展，经过单位领导班子研究讨论之后，决定在全单位范围内开展一次为期一个月时间的安全生产隐患排查整治专项行动，希望各个部门要高度重视起来，认真抓好落实。</p>
+<p>Word for word: "In order to further practically and effectively do well the various tasks of work safety in our unit, to ensure that the various tasks can be carried out smoothly, after research and discussion by the unit's leadership team, it has been decided to carry out, throughout the whole unit, a special action for the investigation and rectification of work-safety hazards lasting a period of one month's time; it is hoped that every department will raise its attention high and earnestly grasp the implementation."</p>
+<p><strong>After polishing</strong></p>
+<p>为切实做好安全生产工作，经研究，决定在全单位开展为期一个月的安全隐患排查整治专项行动。请各部门高度重视，认真抓好落实。</p>
+<p>Word for word: "To do the work of work safety well in real earnest, after study it has been decided to carry out across the whole unit a one-month special action to investigate and rectify safety hazards. All departments are asked to give it their full attention and to grasp the implementation earnestly."</p>
+<h2>What was changed</h2>
 <ul>
-<li>Minutes are generally not stamped with the official seal; "the meeting held" and "the meeting decided" introduce the content.</li>
-<li>The discussion and individual positions are not written at all; only the conclusions and the division of work are kept.</li>
-<li>All names, dates and percentages are invented placeholders [to be verified].</li>
+<li><strong>Doubled modifiers cut</strong>: of "further practically and effectively", only "practically" is kept; "one month's time" loses "time".</li>
+<li><strong>Empty words cut</strong>: "to ensure that the various tasks can be carried out smoothly" repeats what came before; it is deleted.</li>
+<li><strong>Procedural wording compressed</strong>: "after research and discussion by the unit's leadership team" becomes "after study".</li>
+<li><strong>"It is hoped that ... should" changed to "are asked to"</strong>: a downward document states its requirement plainly; it does not use a consulting tone.</li>
+<li>The length drops from roughly 110 characters to roughly 60, and nothing is lost in meaning. If it is still too long, "All departments are asked to give it their full attention" can also go.</li>
 </ul></div></article>
 <div class="note"><div class="box">A sample produced with the engine <code>gongwen-writing</code>, translated from the Chinese; not corpus text.
-Chinese original: <a href="https://greatbeing.github.io/writing-engines/articles/gongwen-6.html">g06 试写稿：办公会纪要</a> ·
-source: <a href="https://github.com/Greatbeing/writing-engines/blob/master/gongwen-writing/examples/g06-厅长办公会纪要.md">gongwen-writing/examples/g06-厅长办公会纪要.md</a></div></div>
-<div class="pager"><a href="gongwen-5.html">← g05 Draft: Polishing, the Light Path</a><span></span></div>
+Chinese original: <a href="https://greatbeing.github.io/writing-engines/articles/gongwen-6.html">g05 试写稿：润色（轻量路径）</a> ·
+source: <a href="https://github.com/Greatbeing/writing-engines/blob/master/gongwen-writing/examples/g05-润色去啰嗦.md">gongwen-writing/examples/g05-润色去啰嗦.md</a></div></div>
+<div class="pager"><a href="gongwen-5.html">← g04 Draft: Annual Work Report, with the Establishment Request Handled Separately</a><a href="gongwen-7.html">g06 Draft: Minutes of an Office Meeting →</a></div>
 <footer><svg viewBox="0 0 96 56" width="40" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M4 14 C30 6, 56 24, 92 12" stroke="#1A1A1A" stroke-width="2.6"/><path d="M12 30 C36 22, 58 38, 82 28" stroke="#1A1A1A" stroke-width="2"/><path d="M20 46 C40 39, 58 53, 72 44" stroke="#B23A2B" stroke-width="2.6"/></svg>采风 · CAIFENG</footer>
 <script>
 const b=document.body,k='cf-read';
