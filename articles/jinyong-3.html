@@ -15,6 +15,9 @@
 html{scroll-behavior:smooth}
 body{background:var(--paper);color:var(--ink);font:16px/1.9 var(--sans);-webkit-font-smoothing:antialiased}
 body.night{--paper:#1C1B19;--ink:#E6E0D3;--ink2:#9C968A;--rule:#3A3731}
+/* logo 三道笔触跟随主题：夜间把固定墨色换成 --ink，否则深底上几乎看不见 */
+svg path[stroke="#1A1A1A"]{stroke:var(--ink)}
+svg path[stroke="#B23A2B"]{stroke:var(--zhu)}
 ::selection{background:var(--zhu);color:var(--paper)}
 a{color:inherit;text-decoration:none;border-bottom:1px solid var(--rule)}
 a:hover{border-color:var(--zhu)}
@@ -78,7 +81,7 @@ nav{position:sticky}
 @keyframes e-ink{from{opacity:0;filter:blur(8px);transform:translateY(12px)}to{opacity:1;filter:none;transform:none}}
 @media(prefers-reduced-motion:reduce){.js nav .brand svg path,.js nav::after,.js .e-in{animation:none;opacity:1;stroke-dashoffset:0;transform:none;filter:none}}
 nav a.lang{border:0;font:12px var(--mono);letter-spacing:.18em;color:var(--ink2);margin-left:22px}nav a.lang:hover{color:var(--zhu)}</style><script>document.documentElement.classList.add('js')</script></head><body>
-<nav><div class="in"><a class="brand" href="../"><svg viewBox="0 0 96 56" width="26" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M4 14 C30 6, 56 24, 92 12" stroke="#1A1A1A" stroke-width="2.6"/><path d="M12 30 C36 22, 58 38, 82 28" stroke="#1A1A1A" stroke-width="2"/><path d="M20 46 C40 39, 58 53, 72 44" stroke="#B23A2B" stroke-width="2.6"/></svg>采风</a><div class="snav"><a class="" href="../engines/">Engines</a><a class="" href="../atoms/">Atoms</a><a class="on" href="../articles/">Articles</a><a class="" href="../lectures/">Lectures</a><a class="" href="../eval/">Evaluation</a><a href="https://github.com/Greatbeing/writing-engines">GitHub ↗</a></div><a class="lang" href="https://greatbeing.github.io/writing-engines/articles/jinyong-3.html">中文</a><div class="tools"><button data-fs="-1" aria-label="Smaller text">A−</button><button data-fs="1" aria-label="Larger text">A＋</button><button id="night" aria-label="Night">Night</button></div></div></nav>
+<nav><div class="in"><a class="brand" href="../"><svg viewBox="0 0 96 56" width="26" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M4 14 C30 6, 56 24, 92 12" stroke="#1A1A1A" stroke-width="2.6"/><path d="M12 30 C36 22, 58 38, 82 28" stroke="#1A1A1A" stroke-width="2"/><path d="M20 46 C40 39, 58 53, 72 44" stroke="#B23A2B" stroke-width="2.6"/></svg>采风</a><div class="snav"><a class="" href="../engines/">Engines</a><a class="" href="../atoms/">Atoms</a><a class="on" href="../articles/">Articles</a><a class="" href="../lectures/">Lectures</a><a class="" href="../eval/">Evaluation</a><a class="lang" href="https://greatbeing.github.io/writing-engines/" hreflang="zh-CN" title="中文站" style="border:0;color:var(--ink2);opacity:.7;font:400 12px var(--mono);letter-spacing:.14em">中文</a><a href="https://github.com/Greatbeing/writing-engines">GitHub ↗</a></div><a class="lang" href="https://greatbeing.github.io/writing-engines/articles/jinyong-3.html">中文</a><div class="tools"><button data-fs="-1" aria-label="Smaller text">A−</button><button data-fs="1" aria-label="Larger text">A＋</button><button id="night" aria-label="Night">Night</button></div></div></nav>
 <div id="bar"></div>
 <article>
 <div class="head"><div class="feng">Jin Yong-style wuxia narrative (金庸体)</div>
@@ -119,7 +122,7 @@ nav a.lang{border:0;font:12px var(--mono);letter-spacing:.18em;color:var(--ink2)
 <p>That night the lamps in the Shen courtyard burned past midnight. Someone said they saw Shen Huaiqiu sitting alone at an empty table, his palm empty, still turning.</p></div></article>
 <div class="note"><div class="box">A sample produced with the engine <code>jinyong-writing</code>, translated from the Chinese; not corpus text.
 Chinese original: <a href="https://greatbeing.github.io/writing-engines/articles/jinyong-3.html">第一回 三帮同席贺新酒 一杯未尽散旧盟</a> ·
-source: <a href="https://github.com/Greatbeing/writing-engines/blob/master/jinyong-writing/examples/jy-3-喜宴.md">jinyong-writing/examples/jy-3-喜宴.md</a></div></div>
+source: <a href="https://github.com/Greatbeing/writing-engines/blob/master/engines/jinyong-writing/examples/jy-3-喜宴.md">engines/jinyong-writing/examples/jy-3-喜宴.md</a></div></div>
 <div class="pager"><a href="jinyong-2.html">← Across the Table</a><a href="acheng-1.html">Night Noodles →</a></div>
 <footer><svg viewBox="0 0 96 56" width="40" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M4 14 C30 6, 56 24, 92 12" stroke="#1A1A1A" stroke-width="2.6"/><path d="M12 30 C36 22, 58 38, 82 28" stroke="#1A1A1A" stroke-width="2"/><path d="M20 46 C40 39, 58 53, 72 44" stroke="#B23A2B" stroke-width="2.6"/></svg>采风 · CAIFENG</footer>
 <script>
