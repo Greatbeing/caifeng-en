@@ -2,6 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Evaluation · Caifeng</title>
+
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -81,7 +82,7 @@ nav{position:sticky}
 @keyframes e-ink{from{opacity:0;filter:blur(8px);transform:translateY(12px)}to{opacity:1;filter:none;transform:none}}
 @media(prefers-reduced-motion:reduce){.js nav .brand svg path,.js nav::after,.js .e-in{animation:none;opacity:1;stroke-dashoffset:0;transform:none;filter:none}}
 nav a.lang{border:0;font:12px var(--mono);letter-spacing:.18em;color:var(--ink2);margin-left:22px}nav a.lang:hover{color:var(--zhu)}</style><script>document.documentElement.classList.add('js')</script></head><body>
-<nav><div class="in"><a class="brand" href="../"><svg viewBox="0 0 96 56" width="26" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M4 14 C30 6, 56 24, 92 12" stroke="#1A1A1A" stroke-width="2.6"/><path d="M12 30 C36 22, 58 38, 82 28" stroke="#1A1A1A" stroke-width="2"/><path d="M20 46 C40 39, 58 53, 72 44" stroke="#B23A2B" stroke-width="2.6"/></svg>采风</a><div class="snav"><a class="" href="../engines/">Engines</a><a class="" href="../atoms/">Atoms</a><a class="" href="../articles/">Articles</a><a class="" href="../lectures/">Lectures</a><a class="on" href="../eval/">Evaluation</a><a href="https://github.com/Greatbeing/writing-engines">GitHub ↗</a></div><a class="lang" href="https://greatbeing.github.io/writing-engines/eval/">中文</a><div class="tools"><button id="night">Night</button></div></div></nav>
+<nav><div class="in"><a class="brand" href="../"><svg viewBox="0 0 96 56" width="26" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M4 14 C30 6, 56 24, 92 12" stroke="#1A1A1A" stroke-width="2.6"/><path d="M12 30 C36 22, 58 38, 82 28" stroke="#1A1A1A" stroke-width="2"/><path d="M20 46 C40 39, 58 53, 72 44" stroke="#B23A2B" stroke-width="2.6"/></svg>采风</a><div class="snav"><a class="" href="../engines/">Engines</a><a class="" href="../atoms/">Atoms</a><a class="" href="../articles/">Articles</a><a class="" href="../lectures/">Lectures</a><a class="on" href="../eval/">Evaluation</a><a class="lang" href="https://greatbeing.github.io/writing-engines/eval/" hreflang="zh-CN" title="中文站" style="border:0;color:var(--ink2);opacity:.7;font:400 12px var(--mono);letter-spacing:.14em">中文</a><a href="https://github.com/Greatbeing/writing-engines">GitHub ↗</a></div><div class="tools"><button id="night">Night</button></div></div></nav>
 
 <style>
 .home{max-width:1080px;margin:0 auto;padding:0 32px}
@@ -141,12 +142,20 @@ nav a.lang{border:0;font:12px var(--mono);letter-spacing:.18em;color:var(--ink2)
 <div class="links"><a href="https://greatbeing.github.io/writing-engines/daily/">Marking desk (Chinese) ↗</a><a href="https://greatbeing.github.io/writing-engines/daily/gems.html">Sentences and lessons (Chinese) ↗</a></div></div></section>
 <section class="tool"><div class="k">02 · MACHINE</div><div>
 <h2>AI-flavor checker</h2><p>Scans for stock phrases, aphorism tone, stacked parallelism and internet slang, and scores each piece against its own engine&rsquo;s standard. The score is a threshold, not a verdict: passing only means no obvious machine flavor. Whether it is good still takes a human reader.</p>
-<span class="st">v0.2 · 16 calibrations</span>
+<span class="st">v0.2 · 17 calibrations</span>
 <div class="links"><a href="https://github.com/Greatbeing/writing-engines/blob/master/tools/ai-flavor-checker.py">Source ↗</a></div></div></section>
 <section class="tool"><div class="k">03 · HUMAN</div><div>
 <h2>Blind review</h2><p>For the same prompt, the engine version and the bare-model version are shuffled and handed to graders who are not told which is which, two graders per prompt. Win rates are judged with Wilson intervals; with too few samples, no conclusion is drawn.</p>
 <span class="st">Design and results in Chinese</span>
 <div class="links"><a href="https://github.com/Greatbeing/writing-engines/blob/master/eval/DESIGN.md">Design (Chinese) ↗</a><a href="https://github.com/Greatbeing/writing-engines/blob/master/eval/RESULTS.md">Results (Chinese) ↗</a></div></div></section>
+<section class="tool"><div class="k">04 · BUILD AN ENGINE</div><div>
+<h2>Style distillation</h2><p>Give it a dozen or so pieces by the same author and it drafts an engine: counts sentence lengths and punctuation, extracts atoms piece by piece, merges them across pieces, picks the countable fingerprints, and writes to the contract. How many pieces an atom appears in is counted by code, not reported by the model; an atom seen in only one piece is marked &ldquo;single-source, unverified&rdquo; and set aside. It does not write red lines&mdash;those are left to someone who knows the genre.</p>
+<span class="st">v0.1 · one existing engine back-tested each week</span>
+<div class="links"><a href="https://github.com/Greatbeing/writing-engines/blob/master/tools/distill.py">Source ↗</a><a href="https://github.com/Greatbeing/writing-engines/blob/master/CONTRIBUTING.md">How to submit ↗</a></div></div></section>
+<section class="tool"><div class="k">05 · DISSECT A STYLE</div><div>
+<h2>Cangjie</h2><p>The no-code version: paste in three or more pieces by the same author, and it extracts the writing moves they actually make, each with textual evidence and an exercise. When you want to submit, it generates an engine draft to SPEC.</p>
+<span class="st live">Evidence checkable word by word</span>
+<div class="links"><a href="https://greatbeing.github.io/writing-engines/cangjie/">Enter Cangjie (Chinese) ↗</a><a href="https://github.com/Greatbeing/writing-engines/blob/master/cangjie/SKILL.md">SKILL.md ↗</a></div></div></section>
 </main>
 <footer><svg viewBox="0 0 96 56" width="40" fill="none" stroke-linecap="round" aria-hidden="true"><path d="M4 14 C30 6, 56 24, 92 12" stroke="#1A1A1A" stroke-width="2.6"/><path d="M12 30 C36 22, 58 38, 82 28" stroke="#1A1A1A" stroke-width="2"/><path d="M20 46 C40 39, 58 53, 72 44" stroke="#B23A2B" stroke-width="2.6"/></svg>采风 · CAIFENG</footer>
 <script>
